@@ -81,12 +81,12 @@ export const categories: Category[] = [
   {
     title: 'Shoes & Sneakers',
     arabic: 'أحذية وكوتشيات',
-    image: 'https://drive.google.com/thumbnail?id=1XFsxCKPL3qRm-80f4c-2je8LwZ9Em836&sz=w1200',
+    image: 'https://drive.google.com/thumbnail?id=1o6Ca0_Y_kQbSmgZOsumV9YoODPeTluB8&sz=w1200',
     accent: '02',
   },
   {
     title: 'Home & Kitchenware',
-    arabic: 'أدوات منزلية ومطبخية',
+    arabic: 'أدوات منزلية ',
     image: 'https://drive.google.com/thumbnail?id=1XFsxCKPL3qRm-80f4c-2je8LwZ9Em836&sz=w1200',
     accent: '03',
   },
@@ -100,7 +100,7 @@ export const categories: Category[] = [
   {
     title: "Men's Galabeya Fabrics",
     arabic: 'أقمشة جلابية رجالي',
-    image: 'https://drive.google.com/thumbnail?id=1XFsxCKPL3qRm-80f4c-2je8LwZ9Em836&sz=w1200',
+    image: 'https://drive.google.com/thumbnail?id=19FZG4Na0lgtu_cVbu8RgkYCsB3EK8myg&sz=w1200',
     accent: '06',
   },
 ];
