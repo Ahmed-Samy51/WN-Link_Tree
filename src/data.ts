@@ -13,17 +13,9 @@ export type Store = {
 
 export const stores: Store[] = [
   {
-    name: 'وادي النيل ستورز',
-    englishName: 'Wady El Neel Stores',
-    image: 'https://drive.google.com/thumbnail?id=1j79lRWTEn3FljHhtlHR38D523HMCSwtZ&sz=w1200',
-    facebook: 'https://www.facebook.com/wadyelNeel/',
-    maps: 'https://maps.app.goo.gl/Bpk2ZCBqEEVfmaUa9',
-    visual: 'store-visual--one',
-    number: '01',
-  },
-  {
-    name: 'وادي النيل',
+    name: 'الفرع الرئيسي: شركة وادي النيل',
     englishName: 'Wady El Neel',
+    note:'شركة وادي النيل هي الفرع الرئيسي لمجموعة وادي الانيل التجارية  ومتوفر بها افسام متنوعة: متميزون بقسم الأقمشة الرجالية والملابس الرجالي والحريمي من أجود الخامات تشكيل متنوع من الأحذية والأدوات المنزلية ',
     image: 'https://drive.google.com/thumbnail?id=1UO1ZGujgrP60yHUI8oW2qk7mjutgljeN&sz=w1200',
     facebook: 'https://www.facebook.com/profile.php?id=100063530247271&sk=mentions',
     maps: 'https://maps.app.goo.gl/fFPZCZh2rhmSFKxU6',
@@ -31,9 +23,21 @@ export const stores: Store[] = [
     number: '02',
   },
   {
+
+    name: 'وادي النيل ستورز',
+    englishName: 'Wady El Neel Stores',
+    note: 'أكبر سنتر تجاري متخصص بالمنيا متخصصون في الملابس الرجالي والحريمي والسجاد والمفروشات والأدوات المنزلية',
+    image: 'https://drive.google.com/thumbnail?id=1j79lRWTEn3FljHhtlHR38D523HMCSwtZ&sz=w1200',
+    facebook: 'https://www.facebook.com/wadyelNeel/',
+    maps: 'https://maps.app.goo.gl/Bpk2ZCBqEEVfmaUa9',
+    visual: 'store-visual--one',
+    number: '01',
+  },
+
+  {
     name: 'قصر وادي النيل ستورز',
     englishName: 'Qasr Wady El Neel Stores',
-    note: 'أقسام سجاد وأقمشة تنجيد وستائر ومراتب',
+    note: 'صرح كبير من السجاد وأقمشة تنجيد والستائر والمراتب',
     image: 'https://drive.google.com/thumbnail?id=1Uq0CY3zwPDDOdfSljCcfBORtsKpNcm9F&sz=w1200',
     facebook: 'https://www.facebook.com/profile.php?id=100064112229226',
     maps: 'https://maps.app.goo.gl/kC2YoenA1GFAe2cM9',
@@ -43,7 +47,7 @@ export const stores: Store[] = [
   {
     name: 'لؤلؤة وادي النيل ستورز',
     englishName: 'Loualoua Wady El Neel Stores',
-    note: 'متخصص في الأحذية فقط',
+    note: 'تشكيل كبير من أرقى خامات الأحذية ',
     image: 'https://drive.google.com/thumbnail?id=1K4qCsbV-r_MkIYOWxyJ0eVXB5dX2liGf&sz=w1200',
     facebook: 'https://www.facebook.com/LO2lo2twadyelneel',
     maps: 'https://maps.app.goo.gl/kC2YoenA1GFAe2cM9',
