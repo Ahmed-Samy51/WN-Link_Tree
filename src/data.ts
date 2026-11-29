@@ -1,5 +1,5 @@
 export const officialLogoUrl =
-'https://drive.google.com/thumbnail?id=1qb0lhX9cxpfr8xAAO3IuIMRw9icaVFaJ&sz=w1200';
+'https://drive.google.com/thumbnail?id=1PYOPYwOtrE87Dqty5AMjHdieDCgZUOJz&sz=w1200';
 export type Store = {
   name: string;
   englishName: string;
@@ -91,8 +91,8 @@ export const categories: Category[] = [
     accent: '04',
   },
   {
-    title: 'Melamine Products',
-    arabic: 'منتجات ميلامين',
+    title: 'curtains',
+    arabic: 'ستائر',
     image: `${imageRoot}YUSJQ8VtWI5H8iQwm2ibw5/image-5.webp`,
     accent: '05',
   },
