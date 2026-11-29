@@ -1,5 +1,5 @@
 export const officialLogoUrl =
-'https://drive.google.com/file/d/1qb0lhX9cxpfr8xAAO3IuIMRw9icaVFaJ/view?usp=drive_link';
+'https://drive.google.com/thumbnail?id=1qb0lhX9cxpfr8xAAO3IuIMRw9icaVFaJ&sz=w1200';
 export type Store = {
   name: string;
   englishName: string;
@@ -15,7 +15,7 @@ export const stores: Store[] = [
   {
     name: 'وادي النيل ستورز',
     englishName: 'Wady El Neel Stores',
-    image: 'https://drive.google.com/file/d/1j79lRWTEn3FljHhtlHR38D523HMCSwtZ/view?usp=drive_link',
+    image: 'https://drive.google.com/thumbnail?id=1j79lRWTEn3FljHhtlHR38D523HMCSwtZ&sz=w1200',
     facebook: 'https://www.facebook.com/wadyelNeel/',
     maps: 'https://maps.app.goo.gl/Bpk2ZCBqEEVfmaUa9',
     visual: 'store-visual--one',
@@ -24,7 +24,7 @@ export const stores: Store[] = [
   {
     name: 'وادي النيل',
     englishName: 'Wady El Neel',
-    image: 'https://drive.google.com/file/d/1UO1ZGujgrP60yHUI8oW2qk7mjutgljeN/view?usp=drive_link',
+    image: 'https://drive.google.com/thumbnail?id=1UO1ZGujgrP60yHUI8oW2qk7mjutgljeN&sz=w1200',
     facebook: 'https://www.facebook.com/profile.php?id=100063530247271&sk=mentions',
     maps: 'https://maps.app.goo.gl/fFPZCZh2rhmSFKxU6',
     visual: 'store-visual--two',
@@ -34,7 +34,7 @@ export const stores: Store[] = [
     name: 'قصر وادي النيل ستورز',
     englishName: 'Qasr Wady El Neel Stores',
     note: 'أقسام سجاد وأقمشة تنجيد وستائر ومراتب',
-    image: 'https://drive.google.com/file/d/1Uq0CY3zwPDDOdfSljCcfBORtsKpNcm9F/view?usp=drive_link',
+    image: 'https://drive.google.com/thumbnail?id=1Uq0CY3zwPDDOdfSljCcfBORtsKpNcm9F&sz=w1200',
     facebook: 'https://www.facebook.com/profile.php?id=100064112229226',
     maps: 'https://maps.app.goo.gl/kC2YoenA1GFAe2cM9',
     visual: 'store-visual--three',
@@ -44,7 +44,7 @@ export const stores: Store[] = [
     name: 'لؤلؤة وادي النيل ستورز',
     englishName: 'Loualoua Wady El Neel Stores',
     note: 'متخصص في الأحذية فقط',
-    image: 'https://drive.google.com/file/d/1K4qCsbV-r_MkIYOWxyJ0eVXB5dX2liGf/view?usp=drive_link',
+    image: 'https://drive.google.com/thumbnail?id=1K4qCsbV-r_MkIYOWxyJ0eVXB5dX2liGf&sz=w1200',
     facebook: 'https://www.facebook.com/LO2lo2twadyelneel',
     maps: 'https://maps.app.goo.gl/kC2YoenA1GFAe2cM9',
     visual: 'store-visual--four',
