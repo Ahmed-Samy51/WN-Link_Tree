@@ -1,5 +1,5 @@
 export const officialLogoUrl =
-'https://drive.google.com/thumbnail?id=1PYOPYwOtrE87Dqty5AMjHdieDCgZUOJz&sz=w1200';
+'https://drive.google.com/thumbnail?id=1PYOPYwOtrE87Dqty5AMjHdieDCgZUOJz&sz=w1600';
 export type Store = {
   name: string;
   englishName: string;
