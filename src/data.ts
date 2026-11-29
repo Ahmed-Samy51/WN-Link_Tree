@@ -87,7 +87,7 @@ export const categories: Category[] = [
   {
     title: 'Home & Kitchenware',
     arabic: 'أدوات منزلية ',
-    image: 'https://drive.google.com/thumbnail?id=1XFsxCKPL3qRm-80f4c-2je8LwZ9Em836&sz=w1200',
+    image: 'https://drive.google.com/thumbnail?id=1egCnGHAfWDBxHX-EOLYsTU9Mu1xQp6f3&sz=w1200',
     accent: '03',
   },
   {
