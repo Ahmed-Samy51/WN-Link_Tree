@@ -67,39 +67,40 @@ const imageRoot = '/manus-storage/async-images/';
 
 export const categories: Category[] = [
   {
-    title: "Women's & Men's Clothing",
-    arabic: 'ملابس حريمي ورجالي',
-    image: `${imageRoot}YUSJQ8VtWI5H8iQwm2ibw5/image-1.webp`,
+    title: "Men's Clothing",
+    arabic: 'ملابس رجالي',
+    image: 'https://drive.google.com/thumbnail?id=158vcDkaIzcnBmAAkevzLCbRH7foUu5a0&sz=w1200',
+    accent: '01',
+  },
+   {
+    title: "Women's Clothing",
+    arabic: 'ملابس حريمي ',
+    image: 'https://drive.google.com/thumbnail?id=1N7ju673X-B4G0CCcexOdhKihVYWkwzQR&sz=w1200',
     accent: '01',
   },
   {
     title: 'Shoes & Sneakers',
     arabic: 'أحذية وكوتشيات',
-    image: `${imageRoot}YUSJQ8VtWI5H8iQwm2ibw5/image-2.webp`,
+    image: 'https://drive.google.com/thumbnail?id=1XFsxCKPL3qRm-80f4c-2je8LwZ9Em836&sz=w1200',
     accent: '02',
   },
   {
     title: 'Home & Kitchenware',
     arabic: 'أدوات منزلية ومطبخية',
-    image: `${imageRoot}YUSJQ8VtWI5H8iQwm2ibw5/image-3.webp`,
+    image: 'https://drive.google.com/thumbnail?id=1XFsxCKPL3qRm-80f4c-2je8LwZ9Em836&sz=w1200',
     accent: '03',
   },
   {
     title: 'Carpets & Home Furnishings',
     arabic: 'سجاد ومفروشات',
-    image: `${imageRoot}YUSJQ8VtWI5H8iQwm2ibw5/image-4.webp`,
+    image: 'https://drive.google.com/thumbnail?id=1XFsxCKPL3qRm-80f4c-2je8LwZ9Em836&sz=w1200',
     accent: '04',
   },
-  {
-    title: 'curtains',
-    arabic: 'ستائر',
-    image: `${imageRoot}YUSJQ8VtWI5H8iQwm2ibw5/image-5.webp`,
-    accent: '05',
-  },
+  
   {
     title: "Men's Galabeya Fabrics",
     arabic: 'أقمشة جلابية رجالي',
-    image: `${imageRoot}w2hMgrcYRDwoosYPAV7JBl/image-1.webp`,
+    image: 'https://drive.google.com/thumbnail?id=1XFsxCKPL3qRm-80f4c-2je8LwZ9Em836&sz=w1200',
     accent: '06',
   },
 ];
