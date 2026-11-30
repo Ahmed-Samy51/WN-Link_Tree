@@ -21,8 +21,8 @@ function Logo({ compact = false }: { compact?: boolean }) {
     <a className={`brand-lockup ${compact ? 'brand-lockup--compact' : ''}`} href="#top" aria-label="Wady El Neel Stores home">
       <span className="brand-lockup__mark" aria-hidden="true"><Gem size={compact ? 16 : 19} strokeWidth={1.5} /></span>
       <span>
-        <strong className="brand-lockup__arabic">لؤلؤة وادي النيل</strong>
-        {!compact && <span className="brand-lockup__english">Wady El Neel Stores</span>}
+        <strong className="brand-lockup__arabic">مجموعة وادي النيل التجارية </strong>
+        {!compact && <span className="brand-lockup__english">Wady ElNeel GROUP</span>}
       </span>
     </a>
   );
@@ -166,7 +166,7 @@ function App() {
             <div className="hero__seal">
               <div className="hero__seal-inner"><span>EST.</span><strong>1948</strong><small>OUR STORY</small></div>
             </div>
-            <div className="hero__logo-card"><OfficialLogo /><span>الاسم اللي اتربينا عليه</span></div>
+            <div className="hero__logo-card"><OfficialLogo /><span>الاسم اللي كبرنا معاه </span></div>
             <div className="hero__art-note hero__art-note--top"><span>01</span><b>TRUST</b><i /></div>
             <div className="hero__art-note hero__art-note--bottom"><span>02</span><b>VALUE</b><i /></div>
             <div className="hero__art-arch" aria-hidden="true"><span /><span /><span /></div>
@@ -221,7 +221,7 @@ function App() {
           <div className="site-footer__links"><p className="footer-label">تابعونا</p>{stores.map((store) => <a key={store.facebook} href={store.facebook} target="_blank" rel="noreferrer">{store.englishName}</a>)}</div>
           <div className="site-footer__stamp"><span>EST.</span><strong>1948</strong><small>EGYPTIAN RETAIL</small></div>
         </div>
-        <div className="site-footer__bottom"><span>© 2026 Wady El Neel Stores. All rights reserved.</span><span>Made with care, since 1948 <Gem size={13} /></span></div>
+        <div className="site-footer__bottom"><span>© 2026 Wady El Neel Stores. All rights reserved.</span><span>Made with lOVE by AR <Gem size={13} /></span></div>
       </footer>
 
       <a className="floating-messenger" href={messengerUrl} target="_blank" rel="noreferrer" aria-label="Message Wady El Neel Stores on Messenger">
