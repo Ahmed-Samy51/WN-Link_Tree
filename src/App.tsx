@@ -16,9 +16,9 @@ import {
 import { categories, officialLogoUrl, stores, type Category, type Store } from './data';
 
 const messengerUrl = 'https://m.me/wadyelNeel';
-// const phoneNumber = '01116326894';
-// const phoneUrl = `tel:${phoneNumber}`;
-// const whatsappUrl = `https://wa.me/201116326894?text=${encodeURIComponent('مرحباً، أريد الاستفسار عن منتجات وفروع مجموعة وادي النيل')}`;
+const phoneNumber = '0';
+const phoneUrl = `tel:${phoneNumber}`;
+const whatsappUrl = `https://wa.me/20?text=${encodeURIComponent('مرحباً، أريد الاستفسار عن منتجات وفروع مجموعة وادي النيل')}`;
 
 function Logo({ compact = false }: { compact?: boolean }) {
   return (
