@@ -127,12 +127,12 @@ button { font: inherit; }
 .heritage-section__facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding-top: 13px; }
 .heritage-fact { min-height: 142px; display: flex; flex-direction: column; justify-content: center; padding: 22px; background: #eee3d4; border-top: 2px solid var(--gold); }
 .heritage-fact strong { color: var(--burgundy); direction: ltr; font: 700 clamp(35px, 4vw, 52px)/1 Inter, sans-serif; letter-spacing: -.08em; }
-.heritage-fact span { color: #806f65; font-size: 11px; font-weight: 700; margin-top: 12px; }
+.heritage-fact span { color: #806f65; font-size: 25; font-weight: 700; margin-top: 12px; }
 
 .stores-section { padding-top: 118px; padding-bottom: 126px; }
 .stores-section__intro, .categories-section__topline { display: flex; align-items: end; justify-content: space-between; gap: 30px; }
 .section-heading { max-width: 640px; }
-.eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--gold); font: 700 10px/1.2 Inter, 'Cairo', sans-serif; letter-spacing: .13em; text-transform: uppercase; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--gold); font: 700 25px/1.2 Inter, 'Cairo', sans-serif; letter-spacing: .13em; text-transform: uppercase; }
 .section-heading h2 { color: var(--dark-burgundy); font-size: clamp(31px, 4vw, 50px); line-height: 1.2; letter-spacing: -.05em; margin: 14px 0 14px; font-weight: 800; }
 .section-heading p { color: #75665e; font-size: 14px; line-height: 1.95; max-width: 490px; margin: 0; }
 .text-link { display: inline-flex; align-items: center; gap: 10px; color: var(--burgundy); font-size: 11px; font-weight: 700; border-bottom: 1px solid rgba(118,46,59,.35); padding-bottom: 8px; white-space: nowrap; transition: gap .2s ease; }
