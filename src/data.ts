@@ -13,14 +13,14 @@ export type Store = {
 
 export const stores: Store[] = [
   {
-    name: 'الفرع الرئيسي: شركة وادي النيل',
+    name: 'شركة وادي النيل',
     englishName: 'Wady El Neel',
-    note:'شركة وادي النيل هي الفرع الرئيسي لمجموعة وادي الانيل التجارية  ومتوفر بها افسام متنوعة: متميزون بقسم الأقمشة الرجالية والملابس الرجالي والحريمي من أجود الخامات تشكيل متنوع من الأحذية والأدوات المنزلية ',
+    note:'شركة وادي النيل هي الفرع الرئيسي لمجموعة وادي الانيل التجارية  ومتوفر بها افسام متنوعة: متميزون بأقسام الأقمشة الرجالية والملابس الرجالي والحريمي من أجود الخامات تشكيل متنوع من الأحذية والأدوات المنزلية ',
     image: 'https://drive.google.com/thumbnail?id=1UO1ZGujgrP60yHUI8oW2qk7mjutgljeN&sz=w1200',
     facebook: 'https://www.facebook.com/profile.php?id=100063530247271&sk=mentions',
     maps: 'https://maps.app.goo.gl/fFPZCZh2rhmSFKxU6',
     visual: 'store-visual--two',
-    number: '02',
+    number: '01',
   },
   {
 
@@ -31,7 +31,7 @@ export const stores: Store[] = [
     facebook: 'https://www.facebook.com/wadyelNeel/',
     maps: 'https://maps.app.goo.gl/Bpk2ZCBqEEVfmaUa9',
     visual: 'store-visual--one',
-    number: '01',
+    number: '02',
   },
 
   {
@@ -76,25 +76,25 @@ export const categories: Category[] = [
     title: "Women's Clothing",
     arabic: 'ملابس حريمي ',
     image: 'https://drive.google.com/thumbnail?id=1N7ju673X-B4G0CCcexOdhKihVYWkwzQR&sz=w1200',
-    accent: '01',
+    accent: '02',
   },
   {
     title: 'Shoes & Sneakers',
     arabic: 'أحذية وكوتشيات',
     image: 'https://drive.google.com/thumbnail?id=1o6Ca0_Y_kQbSmgZOsumV9YoODPeTluB8&sz=w1200',
-    accent: '02',
+    accent: '03',
   },
   {
     title: 'Home & Kitchenware',
     arabic: 'أدوات منزلية ',
     image: 'https://drive.google.com/thumbnail?id=1egCnGHAfWDBxHX-EOLYsTU9Mu1xQp6f3&sz=w1200',
-    accent: '03',
+    accent: '04',
   },
   {
     title: 'Carpets & Home Furnishings',
     arabic: 'سجاد ومفروشات',
     image: 'https://drive.google.com/thumbnail?id=1XFsxCKPL3qRm-80f4c-2je8LwZ9Em836&sz=w1200',
-    accent: '04',
+    accent: '05',
   },
   
   {
