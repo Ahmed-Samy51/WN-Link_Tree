@@ -1,6 +1,6 @@
-# Wady El Neel Stores
+# Wady El Neel Group
 
-Premium Arabic-first Link-in-Bio style website for **Wady El Neel Stores / لؤلؤة وادي النيل**, an Egyptian retail business established in 1948.
+Premium Arabic-first Link-in-Bio style website for **Wady El Neel Group / مجموعة وادي النيل التجارية**, an Egyptian retail group established in Maghagha, Minya in 1948.
 
 ## Run locally
 
@@ -30,4 +30,4 @@ The category images currently use Manus-managed storage paths so they can be rep
 
 ## Content notes
 
-All branch Facebook links, Google Maps links, and the Messenger support URL are centralized in `src/data.ts` and preserved exactly from the brief. No phone numbers, addresses, opening hours, ratings, Instagram accounts, WhatsApp numbers, ordering URLs, or other unverified business details are included.
+All branch Facebook links, Google Maps links, and the Messenger support URL are centralized in `src/data.ts` and preserved exactly from the brief. The verified business phone number `01116326894` is used only for the direct-call and WhatsApp CTAs in `src/App.tsx`; no addresses, opening hours, ratings, Instagram accounts, or unverified ordering claims are included.
